@@ -1,0 +1,17 @@
+{
+  "name": "like-photo",
+  "version": "1.0.0",
+  "description": "Create product images for online shops from your existing product photos: lifestyle scenes and images with text callouts, reviewed and accepted in the conversation.",
+  "author": {
+    "name": "like.photo",
+    "email": "hello@like.photo",
+    "url": "https://like.photo"
+  },
+  "homepage": "https://like.photo",
+  "license": "MIT",
+  "keywords": ["product photos", "ecommerce", "amazon", "shopify", "jtl", "images"],
+  "icon": "./assets/icon.png",
+  "supportUrl": "https://like.photo/contact",
+  "privacyPolicyUrl": "https://like.photo/privacy",
+  "termsOfServiceUrl": "https://like.photo/terms"
+}

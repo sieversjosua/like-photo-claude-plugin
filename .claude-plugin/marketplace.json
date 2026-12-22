@@ -1,0 +1,12 @@
+{
+  "name": "like-photo",
+  "description": "The like.photo plugin for Claude: product images from your product photos.",
+  "owner": { "name": "like.photo", "email": "hello@like.photo" },
+  "plugins": [
+    {
+      "name": "like-photo",
+      "source": "./",
+      "description": "Create product images for online shops from your existing product photos."
+    }
+  ]
+}

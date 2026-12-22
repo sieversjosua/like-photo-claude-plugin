@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "like-photo": {
+      "type": "http",
+      "url": "https://like.photo/api/mcp/claude"
+    }
+  }
+}
